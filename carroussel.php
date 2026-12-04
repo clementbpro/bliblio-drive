@@ -5,15 +5,7 @@ $livres = [
     ["image" => "1984.jpg", "titre" => "Nouveauté du mois"]
 ];
 ?>
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-
-<body>
 
     <!-- Ton code du carrousel ici -->
 <div id="demo" class="carousel slide"
@@ -46,7 +38,3 @@ $livres = [
     </button>
 
 </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
-</html>
