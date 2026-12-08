@@ -63,9 +63,6 @@
 </nav>
 
 			</div>
-			<div class="col-sm-3">
-					image Moulinsart
-			</div>
 		</div>
 		<div class="row">
 		   <div class="col-sm-9">
@@ -77,7 +74,7 @@
 <!-- Carousel -->
 
 <?php
-echo "Bonjour";
+include 'carroussel.php';
 ?>
 
 <!-- Fin du carroussel -->
@@ -87,7 +84,7 @@ echo "Bonjour";
 
 
 <!-- Image Blibliothèque -->
-<img src="blibliothèque.png" alt="Image blibliothèque" width="300" height="200" border ="5">
+<img src="Moulinsart.jpg" alt="Image Moulinsart" width="300" height="200" border ="5">
 
 
 <!-- Formulaire de connexion / profil connecté (include) -->
