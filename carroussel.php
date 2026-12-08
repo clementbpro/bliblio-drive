@@ -7,7 +7,7 @@ $livres = [
 ?>
 
 
-    <!-- Ton code du carrousel ici -->
+    <!-- Carrousel -->
 <div id="demo" class="carousel slide"
      data-bs-ride="carousel"
      data-bs-interval="3000">
