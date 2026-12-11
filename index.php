@@ -6,6 +6,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 	<style>
+<?php
+    require 'connexion_bdd.php';
+?>
 #demo .carousel-control-prev {
     left: 35%;
     width: 5%;
@@ -29,8 +32,6 @@
 </div>
 
 
-
-
 	<body>
 	<div class="container-fluid">
 		<div class="row">
@@ -39,6 +40,8 @@
 <?php
 include 'navbar.php';
 ?>
+<!-- Texte au dessus du carroussel-->
+<h1 class="text-center">Dernières aquisitions</h1>
 
 
 					carroussel / résultat de la recherche / pages d'admin (ajout d'un livre)
@@ -58,7 +61,6 @@ include 'carroussel.php';
 <!-- Formulaire de connexion / profil connecté (include) -->
 <div class="container mt-3">
   <div class="border border-dark rounded p-3 text-center" style="width: 250px;">
-
     <h6>Se connecter</h6>
     <form>
       <label>Identifiant</label>
@@ -67,11 +69,10 @@ include 'carroussel.php';
       <input type="password" class="form-control mb-2">
       <button class="btn btn-primary">Connexion</button>
     </form>
-
-
-
   </div>
 </div>
+
+
 
 			</div>
 		</div>

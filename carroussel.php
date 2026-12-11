@@ -1,25 +1,17 @@
 <?php
     require 'connexion_bdd.php';
-    $select = $connexion_bdd.php->prepare("SELECT * FROMlivre where datelivre=:nom AND prenom=:prenom");
-?>
 
+$select = $connexion->prepare("SELECT nolivre, titre, photo FROM livre ORDER BY dateajout DESC LIMIT 3");
+$select->execute();
+$livre = $select->fetchAll(PDO::FETCH_ASSOC);
+?>
     <!-- Carrousel -->
-<div id="demo" class="carousel slide"
+<div id="dem    o" class="carousel slide"
      data-bs-ride="carousel"
      data-bs-interval="3000">
 
     <div class="carousel-inner">
 
-        <?php foreach ($livres as $index => $livre) { ?>
-
-            <div class="carousel-item <?= $index === 0 ? 'active' : '' ?>">
-                <img src="<?= htmlspecialchars($livre['image']) ?>"
-                     alt="<?= htmlspecialchars($livre['titre']) ?>"
-                     class="d-block mx-auto"
-                     style="width:15%">
-            </div>
-
-        <?php } ?>
 
     </div>
 
@@ -32,5 +24,4 @@
             data-bs-target="#demo" data-bs-slide="next">
         <span class="carousel-control-next-icon"></span>
     </button>
-
 </div>
