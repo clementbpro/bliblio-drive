@@ -19,7 +19,7 @@
     <title>Bliblio-Drive</title>
 	</head>
 	
-<!-- Couleur de fond -->
+<!-- Couleur de fond  -->
 <body style="background-color: lightblue;">
 </body>
 
@@ -36,48 +36,16 @@
 		<div class="row">
 			<div class="col-sm-9">
 <!-- Barre de recherche (include)(navbar) -->
-	
-
-<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
-  <div class="container-fluid">
-
-    <a class="navbar-brand" href="javascript:void(0)">Bliblio-Drive</a>
-
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse align-items-center" id="mynavbar">
-
-      <form class="d-flex align-items-center ms-2">
-        <input class="form-control me-2"
-               type="text"
-               placeholder="Rechercher dans le catalogue ( saisie du nom de l'auteur)"
-               style="width: 600px;">
-
-        <button class="btn btn-primary" type="button">Panier</button>
-      </form>
-
-    </div>
-  </div>
-</nav>
-
-			</div>
-		</div>
-		<div class="row">
-		   <div class="col-sm-9">
+<?php
+include 'navbar.php';
+?>
 
 
 					carroussel / résultat de la recherche / pages d'admin (ajout d'un livre)
 <!-- Carroussel / résultat de la recherche / pages d'admin (ajout d'un livre) -->
-					 <body>
-<!-- Carousel -->
-
 <?php
 include 'carroussel.php';
 ?>
-
-<!-- Fin du carroussel -->
 					 
 			</div>
 			<div class="col-sm-3">

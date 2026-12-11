@@ -1,11 +1,7 @@
 <?php
-$livres = [
-    ["image" => "ravage.jpg", "titre" => "Nouveauté du jour"],
-    ["image" => "Anna_Karenine.jpg", "titre" => "Nouveauté de la semaine"],
-    ["image" => "1984.jpg", "titre" => "Nouveauté du mois"]
-];
+    require 'connexion_bdd.php';
+    $select = $connexion_bdd.php->prepare("SELECT * FROMlivre where datelivre=:nom AND prenom=:prenom");
 ?>
-
 
     <!-- Carrousel -->
 <div id="demo" class="carousel slide"
