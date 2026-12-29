@@ -1,11 +1,12 @@
 <?php
-    try {
-        $dns = 'mysql:host=localhost;dbname=Bliblio-drive'; // dbname : nom de la base
-        $utilisateur = 'root'; // root sur vos postes
-        $motDePasse = ''; // pas de mot de passe sur vos postes
-        $connexion = new PDO( $dns, $utilisateur, $motDePasse );
-    } catch (Exception $e) {
-        echo "Connexion à MySQL impossible : ", $e->getMessage();
-        die();
-    }
+try {
+    $dns = 'mysql:host=localhost;dbname=biblio-drive;charset=utf8mb4';
+    $utilisateur = 'root';
+    $motDePasse = '';
+    $connexion = new PDO($dns, $utilisateur, $motDePasse);
+    $connexion->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+} catch (Exception $e) {
+    echo "Connexion à MySQL impossible : ", $e->getMessage();
+    die();
+}
 ?>
